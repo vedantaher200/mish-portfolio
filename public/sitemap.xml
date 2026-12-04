@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <!-- Editable: replace domain with your final deployed Vercel / custom domain URL -->
+  <url>
+    <loc>https://mish-portfolio.vercel.app/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://mish-portfolio.vercel.app/images/minakshi-profile.png</image:loc>
+      <image:title>Minakshi Mahesh Chavan – B.Tech Electrical Engineering Student</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mish-portfolio.vercel.app/certificates/matlab-onramp-preview.png</image:loc>
+      <image:title>MATLAB Onramp Certificate – MathWorks Training Services</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mish-portfolio.vercel.app/certificates/basics-of-electric-vehicle-preview.png</image:loc>
+      <image:title>Basics of Electric Vehicle – ASDC and Eicher Certificate</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mish-portfolio.vercel.app/certificates/yunova-electrical-wiring-certificate.webp</image:loc>
+      <image:title>Electrical Wiring Basics – YUNOVA Certificate</image:title>
+    </image:image>
+  </url>
+</urlset>
