@@ -1125,6 +1125,64 @@ section[id] {
   line-height: 1.35;
 }
 
+.hr-profile-strip {
+  margin-top: 1.4rem;
+  padding: 1.05rem 1.2rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(217, 154, 84, 0.38);
+  background: linear-gradient(135deg, rgba(217, 154, 84, 0.09), rgba(110, 154, 181, 0.08));
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hr-profile-strip:hover {
+  border-color: rgba(217, 154, 84, 0.65);
+  box-shadow: var(--shadow-sm);
+}
+
+@media (min-width: 640px) {
+  .hr-profile-strip {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.hr-profile-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.hr-profile-company {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--amber-deep);
+}
+
+.hr-profile-role {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.35;
+}
+
+.hr-profile-cta {
+  align-self: flex-start;
+  flex-shrink: 0;
+}
+
+@media (min-width: 640px) {
+  .hr-profile-cta {
+    align-self: center;
+  }
+}
+
 /* AVRMitra Company Story Card */
 .company-story-card {
   margin-top: 1.6rem;
@@ -2141,7 +2199,8 @@ section[id] {
   .resume-strip-actions .btn,
   .cert-compact-actions .btn,
   .cert-modal-footer .btn,
-  .company-cta {
+  .company-cta,
+  .hr-profile-cta {
     width: 100%;
   }
 

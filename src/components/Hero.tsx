@@ -56,6 +56,7 @@ export function Hero() {
               height={460}
               loading="eager"
               decoding="async"
+              fetchPriority="high"
             />
           </div>
         </div>

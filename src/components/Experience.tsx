@@ -89,6 +89,28 @@ export function Experience() {
                 ))}
               </ul>
             </div>
+
+            <div className="hr-profile-strip">
+              <div className="hr-profile-meta">
+                <span className="hr-profile-company">
+                  Company: {EXPERIENCE_DATA.company}
+                </span>
+                <p className="hr-profile-role">
+                  Role: {EXPERIENCE_DATA.hrProfileTitle}
+                </p>
+              </div>
+
+              <a
+                href={EXPERIENCE_DATA.hrProfileUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-primary btn-sm hr-profile-cta"
+                aria-label="View Official HR Profile at AVRMitra in a new tab"
+              >
+                <ExternalLinkIcon className="btn-icon" />
+                {EXPERIENCE_DATA.hrProfileLabel}
+              </a>
+            </div>
           </article>
         </div>
 

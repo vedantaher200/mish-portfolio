@@ -77,6 +77,9 @@ export const EXPERIENCE_DATA = {
   mainIdentity: 'Human Resources (HR) — AVRMitra',
   company: 'AVRMitra',
   designation: 'HR Team Member',
+  hrProfileTitle: 'Head of Human Resources (HR)',
+  hrProfileUrl: 'https://www.avrmitra.com/hr',
+  hrProfileLabel: 'View Official HR Profile',
   website: 'https://avrmitra.com/',
   hrIntro:
     "Being part of AVRMitra's team, Minakshi is associated with the Human Resources function, bringing a people-focused perspective to a growing technology startup. Alongside her Electrical Engineering education, she represents the importance of communication, collaboration and people-centered teamwork within the company.",
